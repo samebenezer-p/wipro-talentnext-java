@@ -1,0 +1,20 @@
+# Compiled Java & Maven artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+out/
+
+# IDE & Eclipse metadata
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
